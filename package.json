@@ -1,6 +1,6 @@
 {
-  "name": "screen-recorder-app",
-  "version": "0.1.0",
+  "name": "xscreenrecorder",
+  "version": "0.0.1",
   "description": "桌面版屏幕录制工具（Electron）",
   "main": "main.js",
   "author": "heyuan110",
@@ -18,7 +18,16 @@
   },
   "build": {
     "appId": "com.heyuan110.screenrecorder",
-    "productName": "Screen Recorder",
+    "productName": "XScreenRecorder",
+    "asar": true,
+    "compression": "maximum",
+    "electronLanguages": [
+      "en-US",
+      "zh-CN",
+      "fr",
+      "es"
+    ],
+    "icon": "build/icon.jpg",
     "directories": {
       "output": "dist",
       "buildResources": "build"
@@ -34,6 +43,7 @@
         "dmg",
         "zip"
       ],
+      "icon": "build/icon.icns",
       "category": "public.app-category.video",
       "hardenedRuntime": false,
       "gatekeeperAssess": false,
@@ -48,6 +58,8 @@
         "nsis",
         "zip"
       ],
+      "icon": "build/icon.ico",
+      "executableName": "XScreenRecorder",
       "artifactName": "${productName}-${version}-${arch}.${ext}"
     }
   }

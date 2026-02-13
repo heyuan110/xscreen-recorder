@@ -1,4 +1,4 @@
-# Screen Recorder
+# XScreen Recorder
 
 [English](#english) | [中文](#中文)
 
@@ -54,6 +54,12 @@ npm run dist:mac
 
 Build output will be in the `dist/` directory (`.dmg` and `.zip`).
 
+### Download (Baidu Netdisk)
+
+- File: `XScreenRecorder-0.0.1-arm64.dmg`
+- Link: https://pan.baidu.com/s/1FjRpmOEMId0AWuJIfoK34w?pwd=5upm
+- Extraction code: `5upm`
+
 ## Tech Stack
 
 | Component | Technology |
@@ -97,7 +103,7 @@ The app uses Electron's `desktopCapturer` and `setDisplayMediaRequestHandler` to
 
 <a id="中文"></a>
 
-# Screen Recorder（中文）
+# XScreen Recorder（中文）
 
 一款免费、开源的桌面录屏工具，基于 Electron 构建。支持录制屏幕、麦克风音频、自定义水印，导出高清 MP4 — 全程本地处理，不上传任何数据。
 
@@ -146,6 +152,12 @@ npm run dist:mac
 ```
 
 构建产物在 `dist/` 目录下（`.dmg` 和 `.zip`）。
+
+### 网盘下载（百度网盘）
+
+- 文件：`XScreenRecorder-0.0.1-arm64.dmg`
+- 链接：https://pan.baidu.com/s/1FjRpmOEMId0AWuJIfoK34w?pwd=5upm
+- 提取码：`5upm`
 
 ## 技术栈
 
